@@ -166,6 +166,9 @@ def page(tpl_head, tpl_header, tpl_footer, title, desc, canonical, ld, main, nav
 
 def main():
     tpl = open(TEMPLATE, encoding="utf-8").read().replace('"../../', '"/').replace(" ../../", " /")
+    # Blog pages carry no quote form: drop the embed script and the pop-up.
+    tpl = re.sub(r'<script type="text/javascript">\s*var po_host=.*?</script>\s*', "", tpl, flags=re.S)
+    tpl = re.sub(r'<dialog id="quote-modal".*?</dialog>', "", tpl, flags=re.S)
     i_main, i_end = tpl.find("<main"), tpl.find("</main>") + 7
     i_body = tpl.find("<body")
     tpl_head, tpl_header, tpl_footer = tpl[:i_body], tpl[i_body:i_main], tpl[i_end:]
