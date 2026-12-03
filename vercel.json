@@ -191,6 +191,14 @@
       "destination": "/api/blog?kind=sitemap"
     },
     {
+      "source": "/post-sitemap.xml",
+      "destination": "/api/blog?kind=post-sitemap"
+    },
+    {
+      "source": "/page-sitemap.xml",
+      "destination": "/api/blog?kind=page-sitemap"
+    },
+    {
       "source": "/llms.txt",
       "destination": "/api/blog?kind=llms"
     }

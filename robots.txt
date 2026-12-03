@@ -84,3 +84,5 @@ Allow: /
 # Full site text for AI: https://plumberburienwa.com/llms-full.txt
 
 Sitemap: https://plumberburienwa.com/sitemap.xml
+Sitemap: https://plumberburienwa.com/page-sitemap.xml
+Sitemap: https://plumberburienwa.com/post-sitemap.xml

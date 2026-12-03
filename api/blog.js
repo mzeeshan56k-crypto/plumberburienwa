@@ -57,16 +57,27 @@ module.exports = (req, res) => {
     return send(res, 200, "text/html; charset=utf-8", read("_posts", "_index.html").replace("<!--POSTS-->", inner));
   }
 
-  if (kind === "sitemap") {
+  // sitemap.xml is an index of page-sitemap.xml (site pages) and
+  // post-sitemap.xml (the blog index and live posts).
+  if (kind === "sitemap" || kind === "page-sitemap" || kind === "post-sitemap") {
+    const head = `<?xml version="1.0" encoding="UTF-8"?>\n<?xml-stylesheet type="text/xsl" href="/sitemap.xsl"?>\n`;
+    const url = (loc, lastmod, priority) => `  <url><loc>${DOMAIN}${loc}</loc><lastmod>${lastmod}</lastmod><priority>${priority}</priority></url>`;
+    const urlset = (rows) => `${head}<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${rows.join("\n")}\n</urlset>\n`;
     const pages = JSON.parse(read("_data", "sitemap-pages.json"));
-    const rows = pages.map((p) => `  <url><loc>${DOMAIN}${p.path}</loc><lastmod>${p.lastmod}</lastmod><priority>${p.priority}</priority></url>`);
-    if (live.length) {
-      const newest = live.map((p) => p.publishAt.slice(0, 10)).sort().pop();
-      rows.push(`  <url><loc>${DOMAIN}/blog/</loc><lastmod>${newest}</lastmod><priority>0.7</priority></url>`);
-      for (const p of live) rows.push(`  <url><loc>${DOMAIN}/blog/${p.slug}/</loc><lastmod>${p.publishAt.slice(0, 10)}</lastmod><priority>0.6</priority></url>`);
+    const pagesMod = pages.map((p) => p.lastmod).sort().pop();
+    const postsMod = live.length ? live.map((p) => p.publishAt.slice(0, 10)).sort().pop() : null;
+
+    if (kind === "page-sitemap") {
+      return send(res, 200, "application/xml; charset=utf-8", urlset(pages.map((p) => url(p.path, p.lastmod, p.priority))));
     }
-    const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<?xml-stylesheet type="text/xsl" href="/sitemap.xsl"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${rows.join("\n")}\n</urlset>\n`;
-    return send(res, 200, "application/xml; charset=utf-8", xml);
+    if (kind === "post-sitemap") {
+      const rows = postsMod ? [url("/blog/", postsMod, "0.7")] : [];
+      for (const p of live.slice().sort((a, b) => b.publishAt.localeCompare(a.publishAt))) rows.push(url(`/blog/${p.slug}/`, p.publishAt.slice(0, 10), "0.6"));
+      return send(res, 200, "application/xml; charset=utf-8", urlset(rows));
+    }
+    const maps = [`  <sitemap><loc>${DOMAIN}/page-sitemap.xml</loc><lastmod>${pagesMod}</lastmod></sitemap>`];
+    if (postsMod) maps.push(`  <sitemap><loc>${DOMAIN}/post-sitemap.xml</loc><lastmod>${postsMod}</lastmod></sitemap>`);
+    return send(res, 200, "application/xml; charset=utf-8", `${head}<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${maps.join("\n")}\n</sitemapindex>\n`);
   }
 
   if (kind === "llms") {
