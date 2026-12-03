@@ -1,0 +1,3 @@
+## Planning a polybutylene replacement
+
+Most replacements follow the same order. The plumber first maps every run of polybutylene, from the main line to each fixture. New PEX or copper lines are then run alongside the old ones, so the house stays usable during the work. Each fixture is switched to the new line, and the old pipe is disconnected and usually left in place inside walls. Finally, the new system is pressure tested and inspected under the permit. In crawl space homes, much of the work happens under the floor, which keeps wall openings small. Many homeowners replace the yard service line at the same time, since one trench or pull serves both jobs.

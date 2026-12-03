@@ -98,6 +98,8 @@ def render(md):
     for b in blocks:
         lines = b.strip().splitlines()
         first = lines[0]
+        if first.startswith("<!--"):
+            continue
         if first.startswith("## "):
             text = first[3:].strip()
             h2n += 1

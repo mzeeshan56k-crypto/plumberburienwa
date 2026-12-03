@@ -55,6 +55,50 @@ A service line leak wastes water you pay for, can wash out soil near your founda
 
 For service line leak detection and repair, call a [Burien plumber](/) at (833) 710-2588.
 
+## Service line materials in older Burien homes
+
+The material of your service line says a lot about how long it has left. Many Burien homes have had their line replaced at least once, often with whatever was common at the time.
+
+| Material | How to recognize it | What to expect |
+| --- | --- | --- |
+| Galvanized steel | Gray metal, threaded joints | Rusts from the inside, low pressure, leaks |
+| Copper | Reddish metal, often Type K | Long life, can pit in some soils |
+| Polybutylene | Gray or blue flexible plastic | Prone to sudden failure, replace it |
+| Polyethylene | Black flexible plastic | Common in newer lines, durable |
+| PEX | Red, blue or white plastic | Modern choice, flexible and durable |
+
+You can usually see the material where the line enters the house or in the meter box. If you see two different materials, the line was probably repaired in sections.
+
+## Repair methods for a buried line
+
+How a service line is repaired depends on the leak, the material and what sits above it.
+
+- **Spot repair.** The plumber digs at the leak and replaces a short section. Fast and affordable for a single leak on a line in fair shape.
+- **Trench replacement.** A narrow trench is dug from the meter to the house and a new line is laid. Best for short, open runs under lawn.
+- **Trenchless pull.** A new line is pulled through the path of the old one, or bored through the soil, with small pits at each end. Useful when driveways, patios or mature plants sit over the line.
+
+On sloped lots, a trenchless method often avoids disturbing retaining walls and rockeries, which are common in Burien yards.
+
+## Call 811 before any digging
+
+Washington law requires anyone who digs, including homeowners, to contact the 811 utility locate service at least two business days before excavation. Locators mark buried gas, power, communication and water lines with paint or flags. Hitting a gas line can be deadly, and hitting a fiber or power line can be expensive. A licensed plumber handles this request as part of the job.
+
+## Protecting the new line
+
+A new service line can last decades with a little care.
+
+- Keep it at the correct depth so it is protected from frost and digging.
+- Use a sleeve where the line passes through the foundation.
+- Install a new main shutoff valve at the house end.
+- Avoid planting large trees directly over the route.
+- Keep a sketch or photo of the line's path for future projects.
+
+Taking these steps once means you will not be guessing where the line runs the next time someone digs in the yard.
+
+## Why service line leaks hide in Burien yards
+
+Our soils stay damp for much of the year, and many lots slope toward Puget Sound. Water from a buried leak often soaks downhill and drains away without ever pooling on the surface. On clay soils, it may surface far from the actual leak. That is why the water meter test is more reliable than looking for puddles, and why acoustic leak detection is worth it before anyone starts digging.
+
 ## Frequently asked questions
 
 ### How do I know if my water line is leaking underground?
@@ -68,3 +112,7 @@ Most take one day, depending on length, depth and access.
 
 ### Will my water district fix the leak?
 Only if it is on their side of the meter. The line from the meter to the house is usually the homeowner's to repair.
+
+<!-- expanded -->
+
+<!-- topuped -->

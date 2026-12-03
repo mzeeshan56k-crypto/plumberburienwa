@@ -572,8 +572,8 @@
   "clusterName": "Water Heaters",
   "publishAt": "2026-12-03T17:00:00Z",
   "date": "December 3, 2026",
-  "minutes": 3,
-  "words": 687
+  "minutes": 5,
+  "words": 1110
  },
  {
   "slug": "water-heater-lifespan",
@@ -584,8 +584,8 @@
   "clusterName": "Water Heaters",
   "publishAt": "2026-12-03T17:00:00Z",
   "date": "December 3, 2026",
-  "minutes": 3,
-  "words": 610
+  "minutes": 5,
+  "words": 1101
  },
  {
   "slug": "pinhole-leaks-copper-pipes",
@@ -596,8 +596,8 @@
   "clusterName": "Pipes and Water Pressure",
   "publishAt": "2026-12-03T17:00:00Z",
   "date": "December 3, 2026",
-  "minutes": 3,
-  "words": 623
+  "minutes": 5,
+  "words": 1085
  },
  {
   "slug": "polybutylene-pipes",
@@ -608,8 +608,8 @@
   "clusterName": "Pipes and Water Pressure",
   "publishAt": "2026-12-03T17:00:00Z",
   "date": "December 3, 2026",
-  "minutes": 3,
-  "words": 588
+  "minutes": 5,
+  "words": 1069
  },
  {
   "slug": "water-hammer-banging-pipes",
@@ -620,8 +620,8 @@
   "clusterName": "Pipes and Water Pressure",
   "publishAt": "2026-12-03T17:00:00Z",
   "date": "December 3, 2026",
-  "minutes": 3,
-  "words": 554
+  "minutes": 5,
+  "words": 1061
  },
  {
   "slug": "pressure-reducing-valve",
@@ -632,8 +632,8 @@
   "clusterName": "Pipes and Water Pressure",
   "publishAt": "2026-12-03T17:00:00Z",
   "date": "December 3, 2026",
-  "minutes": 3,
-  "words": 619
+  "minutes": 5,
+  "words": 1098
  },
  {
   "slug": "water-service-line-leak",
@@ -644,8 +644,8 @@
   "clusterName": "Pipes and Water Pressure",
   "publishAt": "2026-12-03T17:00:00Z",
   "date": "December 3, 2026",
-  "minutes": 3,
-  "words": 594
+  "minutes": 5,
+  "words": 1100
  },
  {
   "slug": "brown-rusty-tap-water",
@@ -656,8 +656,8 @@
   "clusterName": "Pipes and Water Pressure",
   "publishAt": "2026-12-03T17:00:00Z",
   "date": "December 3, 2026",
-  "minutes": 3,
-  "words": 677
+  "minutes": 5,
+  "words": 1052
  },
  {
   "slug": "sewer-cleanout-location",
@@ -668,8 +668,8 @@
   "clusterName": "Sewer Lines",
   "publishAt": "2026-12-03T17:00:00Z",
   "date": "December 3, 2026",
-  "minutes": 3,
-  "words": 667
+  "minutes": 5,
+  "words": 1051
  },
  {
   "slug": "backwater-valve",
@@ -680,8 +680,8 @@
   "clusterName": "Sewer Lines",
   "publishAt": "2026-12-03T17:00:00Z",
   "date": "December 3, 2026",
-  "minutes": 3,
-  "words": 598
+  "minutes": 5,
+  "words": 1086
  },
  {
   "slug": "burien-sewer-districts",
@@ -692,8 +692,8 @@
   "clusterName": "Sewer Lines",
   "publishAt": "2026-12-03T17:00:00Z",
   "date": "December 3, 2026",
-  "minutes": 3,
-  "words": 595
+  "minutes": 5,
+  "words": 1094
  },
  {
   "slug": "water-heater-size-guide",
@@ -704,8 +704,8 @@
   "clusterName": "Water Heaters",
   "publishAt": "2026-12-03T17:00:00Z",
   "date": "December 3, 2026",
-  "minutes": 3,
-  "words": 698
+  "minutes": 5,
+  "words": 1092
  },
  {
   "slug": "rotten-egg-smell-hot-water",
@@ -716,8 +716,8 @@
   "clusterName": "Water Heaters",
   "publishAt": "2026-12-03T17:00:00Z",
   "date": "December 3, 2026",
-  "minutes": 3,
-  "words": 634
+  "minutes": 5,
+  "words": 1125
  },
  {
   "slug": "shower-drain-hair-clog",
@@ -728,8 +728,8 @@
   "clusterName": "Drains and Clogs",
   "publishAt": "2026-12-03T17:00:00Z",
   "date": "December 3, 2026",
-  "minutes": 3,
-  "words": 594
+  "minutes": 5,
+  "words": 1074
  },
  {
   "slug": "how-often-clean-drains",
@@ -740,8 +740,8 @@
   "clusterName": "Drains and Clogs",
   "publishAt": "2026-12-03T17:00:00Z",
   "date": "December 3, 2026",
-  "minutes": 3,
-  "words": 582
+  "minutes": 5,
+  "words": 1070
  },
  {
   "slug": "running-toilet-fix",
@@ -752,8 +752,8 @@
   "clusterName": "Homeowner Guides",
   "publishAt": "2026-12-03T17:00:00Z",
   "date": "December 3, 2026",
-  "minutes": 3,
-  "words": 680
+  "minutes": 5,
+  "words": 1035
  },
  {
   "slug": "leaky-faucet-repair",
@@ -764,8 +764,8 @@
   "clusterName": "Homeowner Guides",
   "publishAt": "2026-12-03T17:00:00Z",
   "date": "December 3, 2026",
-  "minutes": 3,
-  "words": 634
+  "minutes": 5,
+  "words": 1057
  },
  {
   "slug": "verify-plumber-license-washington",
@@ -776,8 +776,8 @@
   "clusterName": "Homeowner Guides",
   "publishAt": "2026-12-03T17:00:00Z",
   "date": "December 3, 2026",
-  "minutes": 3,
-  "words": 607
+  "minutes": 5,
+  "words": 1074
  },
  {
   "slug": "plumbing-permits-burien",
@@ -788,8 +788,8 @@
   "clusterName": "Homeowner Guides",
   "publishAt": "2026-12-03T17:00:00Z",
   "date": "December 3, 2026",
-  "minutes": 3,
-  "words": 653
+  "minutes": 5,
+  "words": 1100
  },
  {
   "slug": "older-home-plumbing-inspection",
@@ -800,8 +800,8 @@
   "clusterName": "Homeowner Guides",
   "publishAt": "2026-12-03T17:00:00Z",
   "date": "December 3, 2026",
-  "minutes": 3,
-  "words": 653
+  "minutes": 5,
+  "words": 1083
  },
  {
   "slug": "landlord-plumbing-guide",
@@ -812,8 +812,8 @@
   "clusterName": "Homeowner Guides",
   "publishAt": "2026-12-03T17:00:00Z",
   "date": "December 3, 2026",
-  "minutes": 3,
-  "words": 652
+  "minutes": 5,
+  "words": 1058
  },
  {
   "slug": "water-softener-seattle-area",
@@ -824,8 +824,8 @@
   "clusterName": "Homeowner Guides",
   "publishAt": "2026-12-03T17:00:00Z",
   "date": "December 3, 2026",
-  "minutes": 3,
-  "words": 619
+  "minutes": 5,
+  "words": 1072
  },
  {
   "slug": "water-saving-plumbing-upgrades",
@@ -836,7 +836,7 @@
   "clusterName": "Homeowner Guides",
   "publishAt": "2026-12-03T17:00:00Z",
   "date": "December 3, 2026",
-  "minutes": 3,
-  "words": 617
+  "minutes": 5,
+  "words": 1112
  }
 ]

@@ -1,0 +1,3 @@
+## Cost factors for a backwater valve
+
+The price depends on a few things. Depth of the main drain sets how much digging is needed. Inside installs add concrete cutting and patching, while outside installs add a buried access box. Pipe material matters too, since old cast iron or clay needs transition fittings to connect a modern valve. A camera inspection before the install confirms the pipe is sound at that spot. Some sewer districts and insurers also ask for permit records, so the permit and inspection should be part of the quote. Asking for an itemized price lets you compare two quotes fairly.

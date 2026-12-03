@@ -55,6 +55,52 @@ Each bang stresses joints, valves and fixtures. Over time, water hammer can caus
 
 For loud pipes or high pressure, call a [Burien plumber](/) at (833) 710-2588.
 
+## What happens inside the pipe
+
+Water moving through a pipe carries momentum. When a valve snaps shut, that moving water has to stop all at once. The sudden stop creates a pressure spike that travels back through the pipe like a wave. The bang you hear is that wave hitting elbows, fittings and loose sections of pipe.
+
+The faster the water moves and the more suddenly the valve closes, the bigger the spike. That is why water hammer is worse in homes with high water pressure and appliances that close their valves electronically in a split second.
+
+## Which fixtures cause it
+
+| Fixture | Why it triggers water hammer |
+| --- | --- |
+| Washing machine | Electric solenoid valves close instantly |
+| Dishwasher | Fast closing fill valve |
+| Refrigerator ice maker | Small valve that snaps shut |
+| Single handle faucets | Easy to shut off quickly |
+| Toilet fill valve | Can cause a softer thump when the tank fills |
+| Irrigation valves | Large flow stopped suddenly |
+
+Noting which fixture causes the bang is the fastest way to find the right fix.
+
+## Step by step diagnosis
+
+1. Turn on one fixture at a time and shut it off quickly. Note which ones bang.
+2. Check the water pressure with a hose bib gauge.
+3. Go to the crawl space or basement while someone else runs water. Look and listen for pipes that move.
+4. Check the pressure reducing valve near the main line, if your home has one.
+5. Note whether the noise happens on hot, cold or both sides.
+
+If only the washing machine bangs, an arrestor at the washer box usually solves it. If the whole house bangs, start with pressure and pipe supports.
+
+## Types of water hammer arrestors
+
+Modern arrestors use a sealed cushion that does not fill with water over time, unlike the old air chambers in many older homes.
+
+- **Piston arrestors.** A sealed piston compresses an air charge. Compact and common for washers and dishwashers.
+- **Bellows arrestors.** A flexible bellows absorbs the shock. Often used in commercial systems.
+
+Arrestors are sized to the fixture load. A plumber places them as close as possible to the valve causing the problem, since an arrestor far down the line does little good.
+
+## Long term protection
+
+Stopping water hammer protects more than your peace and quiet. Repeated shocks loosen threaded joints on galvanized pipe, strain solder joints on copper and wear out appliance valves early. In older homes, fixing the noise can prevent the next leak.
+
+## Why older homes are more prone to water hammer
+
+Homes built in the 1940s to 1960s often had vertical air chambers behind fixtures to soften pressure spikes. Over decades, the air in those chambers dissolves into the water and the chambers fill completely, so they stop working. These homes also tend to have long, straight pipe runs in the crawl space held by few straps. Add a modern washer with fast solenoid valves and higher street pressure, and an old system that was quiet for years can start banging. Adding modern arrestors and new pipe supports brings it back to quiet operation.
+
 ## Frequently asked questions
 
 ### Is water hammer dangerous?
@@ -68,3 +114,7 @@ Screw on arrestors for washing machine valves are an easy DIY job. Arrestors ins
 
 ### Does water hammer happen in PEX pipes?
 Less often. PEX flexes and absorbs some of the shock, but very high pressure can still cause noise.
+
+<!-- expanded -->
+
+<!-- topuped -->
