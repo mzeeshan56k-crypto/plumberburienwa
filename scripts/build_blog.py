@@ -37,6 +37,8 @@ LAUNCH_WEEK = [utc(2026, 11, 3, 4)] * 3 + [
 ]
 START = utc(2026, 11, 9)
 SLOTS_UTC = (17, 23)
+# Every post still scheduled after this time was released early, at this time.
+RELEASE_REST_AT = utc(2026, 12, 3, 17)
 
 
 def schedule(n):
@@ -47,7 +49,7 @@ def schedule(n):
                 if len(out) < n:
                     out.append(day.replace(hour=h))
         day += timedelta(days=1)
-    return out
+    return [min(t, RELEASE_REST_AT) for t in out]
 
 
 CLUSTERS = {

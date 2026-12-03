@@ -28,6 +28,8 @@ Ranking competitors for Burien and Seattle-area plumbing queries: Roto-Rooter Bu
 
 ## Full publishing schedule (Pacific time)
 
+Posts 48 to 70 were released early on 3 December 2026 at the owner's request.
+
 | # | Publishes | Post | URL |
 | --- | --- | --- | --- |
 | 1 | Mon Nov 2, 8:00 PM | How to Prevent Frozen Pipes in Burien | /blog/prevent-frozen-pipes/ |
@@ -77,26 +79,26 @@ Ranking competitors for Burien and Seattle-area plumbing queries: Roto-Rooter Bu
 | 45 | Wed Dec 2, 9:00 AM | Are Chemical Drain Cleaners Safe for Your Pipes? | /blog/chemical-drain-cleaners/ |
 | 46 | Wed Dec 2, 3:00 PM | Gurgling Drains: What They Mean and How to Fix Them | /blog/gurgling-drains/ |
 | 47 | Thu Dec 3, 9:00 AM | Basement Floor Drain Backing Up? Causes and Fixes | /blog/basement-floor-drain-backup/ |
-| 48 | Thu Dec 3, 3:00 PM | Heat Pump Water Heaters: Are They Worth It in Burien? | /blog/heat-pump-water-heater/ |
-| 49 | Fri Dec 4, 9:00 AM | How Long Do Water Heaters Last? | /blog/water-heater-lifespan/ |
-| 50 | Fri Dec 4, 3:00 PM | Pinhole Leaks in Copper Pipes: Why They Happen | /blog/pinhole-leaks-copper-pipes/ |
-| 51 | Mon Dec 7, 9:00 AM | Polybutylene Pipe: How to Spot It and What to Do | /blog/polybutylene-pipes/ |
-| 52 | Mon Dec 7, 3:00 PM | Banging Pipes: How to Fix Water Hammer | /blog/water-hammer-banging-pipes/ |
-| 53 | Tue Dec 8, 9:00 AM | Pressure Reducing Valves: Signs Yours Is Failing | /blog/pressure-reducing-valve/ |
-| 54 | Tue Dec 8, 3:00 PM | Leaking Water Service Line: Signs, Responsibility and Costs | /blog/water-service-line-leak/ |
-| 55 | Wed Dec 9, 9:00 AM | Brown or Rusty Tap Water: Causes and Fixes | /blog/brown-rusty-tap-water/ |
-| 56 | Wed Dec 9, 3:00 PM | What Is a Sewer Cleanout and Where Is Yours? | /blog/sewer-cleanout-location/ |
-| 57 | Thu Dec 10, 9:00 AM | Backwater Valves: Do Burien Homes Need One? | /blog/backwater-valve/ |
-| 58 | Thu Dec 10, 3:00 PM | Burien Sewer Districts: Who Handles What | /blog/burien-sewer-districts/ |
-| 59 | Fri Dec 11, 9:00 AM | What Size Water Heater Do You Need? | /blog/water-heater-size-guide/ |
-| 60 | Fri Dec 11, 3:00 PM | Rotten Egg Smell in Hot Water: Causes and Fixes | /blog/rotten-egg-smell-hot-water/ |
-| 61 | Mon Dec 14, 9:00 AM | Shower Drain Clogged With Hair: How to Clear It | /blog/shower-drain-hair-clog/ |
-| 62 | Mon Dec 14, 3:00 PM | How Often Should You Clean Your Drains? | /blog/how-often-clean-drains/ |
-| 63 | Tue Dec 15, 9:00 AM | Running Toilet: How to Fix It | /blog/running-toilet-fix/ |
-| 64 | Tue Dec 15, 3:00 PM | Leaky Faucet Repair: Causes and Fixes | /blog/leaky-faucet-repair/ |
-| 65 | Wed Dec 16, 9:00 AM | How to Verify a Plumber's License in Washington | /blog/verify-plumber-license-washington/ |
-| 66 | Wed Dec 16, 3:00 PM | Plumbing Permits in Burien: When You Need One | /blog/plumbing-permits-burien/ |
-| 67 | Thu Dec 17, 9:00 AM | Buying an Older Home in Burien? Check the Plumbing First | /blog/older-home-plumbing-inspection/ |
-| 68 | Thu Dec 17, 3:00 PM | Plumbing Tips for Burien Landlords and Rental Owners | /blog/landlord-plumbing-guide/ |
-| 69 | Fri Dec 18, 9:00 AM | Do You Need a Water Softener in the Seattle Area? | /blog/water-softener-seattle-area/ |
-| 70 | Fri Dec 18, 3:00 PM | Water Saving Plumbing Upgrades for Burien Homes | /blog/water-saving-plumbing-upgrades/ |
+| 48 | Thu Dec 3, 9:00 AM | Heat Pump Water Heaters: Are They Worth It in Burien? | /blog/heat-pump-water-heater/ |
+| 49 | Thu Dec 3, 9:00 AM | How Long Do Water Heaters Last? | /blog/water-heater-lifespan/ |
+| 50 | Thu Dec 3, 9:00 AM | Pinhole Leaks in Copper Pipes: Why They Happen | /blog/pinhole-leaks-copper-pipes/ |
+| 51 | Thu Dec 3, 9:00 AM | Polybutylene Pipe: How to Spot It and What to Do | /blog/polybutylene-pipes/ |
+| 52 | Thu Dec 3, 9:00 AM | Banging Pipes: How to Fix Water Hammer | /blog/water-hammer-banging-pipes/ |
+| 53 | Thu Dec 3, 9:00 AM | Pressure Reducing Valves: Signs Yours Is Failing | /blog/pressure-reducing-valve/ |
+| 54 | Thu Dec 3, 9:00 AM | Leaking Water Service Line: Signs, Responsibility and Costs | /blog/water-service-line-leak/ |
+| 55 | Thu Dec 3, 9:00 AM | Brown or Rusty Tap Water: Causes and Fixes | /blog/brown-rusty-tap-water/ |
+| 56 | Thu Dec 3, 9:00 AM | What Is a Sewer Cleanout and Where Is Yours? | /blog/sewer-cleanout-location/ |
+| 57 | Thu Dec 3, 9:00 AM | Backwater Valves: Do Burien Homes Need One? | /blog/backwater-valve/ |
+| 58 | Thu Dec 3, 9:00 AM | Burien Sewer Districts: Who Handles What | /blog/burien-sewer-districts/ |
+| 59 | Thu Dec 3, 9:00 AM | What Size Water Heater Do You Need? | /blog/water-heater-size-guide/ |
+| 60 | Thu Dec 3, 9:00 AM | Rotten Egg Smell in Hot Water: Causes and Fixes | /blog/rotten-egg-smell-hot-water/ |
+| 61 | Thu Dec 3, 9:00 AM | Shower Drain Clogged With Hair: How to Clear It | /blog/shower-drain-hair-clog/ |
+| 62 | Thu Dec 3, 9:00 AM | How Often Should You Clean Your Drains? | /blog/how-often-clean-drains/ |
+| 63 | Thu Dec 3, 9:00 AM | Running Toilet: How to Fix It | /blog/running-toilet-fix/ |
+| 64 | Thu Dec 3, 9:00 AM | Leaky Faucet Repair: Causes and Fixes | /blog/leaky-faucet-repair/ |
+| 65 | Thu Dec 3, 9:00 AM | How to Verify a Plumber's License in Washington | /blog/verify-plumber-license-washington/ |
+| 66 | Thu Dec 3, 9:00 AM | Plumbing Permits in Burien: When You Need One | /blog/plumbing-permits-burien/ |
+| 67 | Thu Dec 3, 9:00 AM | Buying an Older Home in Burien? Check the Plumbing First | /blog/older-home-plumbing-inspection/ |
+| 68 | Thu Dec 3, 9:00 AM | Plumbing Tips for Burien Landlords and Rental Owners | /blog/landlord-plumbing-guide/ |
+| 69 | Thu Dec 3, 9:00 AM | Do You Need a Water Softener in the Seattle Area? | /blog/water-softener-seattle-area/ |
+| 70 | Thu Dec 3, 9:00 AM | Water Saving Plumbing Upgrades for Burien Homes | /blog/water-saving-plumbing-upgrades/ |
